@@ -2,7 +2,7 @@
 
 [Создаем и верифицируем Алипей](https://github.com/motiontopatience/China/wiki/Alipay)
 
-Выкупаем товары — soon
+[Выкупаем товары](https://github.com/motiontopatience/China/wiki/Buyout)
 
 Оформляем доставку — soon
 
