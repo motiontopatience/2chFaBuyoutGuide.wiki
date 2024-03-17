@@ -2,6 +2,8 @@
 
 [Создаем и верифицируем Алипей](https://github.com/motiontopatience/China/wiki/Alipay)
 
+[Что делать анону без заграна?](https://github.com/motiontopatience/China/wiki/w0-Alipay) (будет дополняться)
+
 [Выкупаем товары](https://github.com/motiontopatience/China/wiki/Buyout)
 
 Оформляем доставку — soon
