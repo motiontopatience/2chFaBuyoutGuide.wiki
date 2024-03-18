@@ -4,7 +4,7 @@
 
 [Создаем и верифицируем Алипей](https://github.com/motiontopatience/China/wiki/Alipay)
 
-[Что делать анону без заграна?](https://github.com/motiontopatience/China/wiki/w0-Alipay) (будет дополняться)
+[Что делать анону без заграна?](https://github.com/motiontopatience/China/wiki/w0-Alipay)
 
 [Выкупаем товары](https://github.com/motiontopatience/China/wiki/Buyout)
 
