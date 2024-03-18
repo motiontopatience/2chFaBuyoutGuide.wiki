@@ -1,3 +1,5 @@
+[Почему ты должен заказывать с Пойзона?](https://github.com/motiontopatience/China/wiki/Why-Poizon)
+
 [Скачиваем приложение Пойзон](https://github.com/motiontopatience/China/wiki/Poizon-app)
 
 [Создаем и верифицируем Алипей](https://github.com/motiontopatience/China/wiki/Alipay)
