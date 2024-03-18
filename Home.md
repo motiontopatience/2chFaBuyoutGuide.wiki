@@ -1,4 +1,4 @@
-[Почему нужно Пойзона?](https://github.com/motiontopatience/China/wiki/Why-Poizon)
+[Почему нужно заказывать на Пойзоне?](https://github.com/motiontopatience/China/wiki/Why-Poizon)
 
 [Скачиваем приложение Пойзон](https://github.com/motiontopatience/China/wiki/Poizon-app)
 
