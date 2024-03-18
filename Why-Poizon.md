@@ -8,4 +8,4 @@
 
 ![blazer](https://github.com/motiontopatience/China/assets/36317378/1947a438-cc3b-41f9-a9d3-949ec0f73503)
 
-С одеждой ситуация аналогичная. 
+С одеждой ситуация аналогичная, но придется [поебаться  с размерами](https://github.com/motiontopatience/China/wiki/Poizon-app).
