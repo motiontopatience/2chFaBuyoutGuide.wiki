@@ -15,3 +15,4 @@
 ![pz8](https://github.com/motiontopatience/China/assets/36317378/a0eb6298-8c3d-41b9-ba87-e4d8abe9c762)
 
 Затем заполни форму выкупа в личном кабинете ДП: «Поможем купить» -> «Новые» -> «Новый заказ» и пополни баланс на нужное количество юаней.
+[Доставка в Россию](https://github.com/motiontopatience/2chFaBuyoutGuide/wiki/Shipping)
