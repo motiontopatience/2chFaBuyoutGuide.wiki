@@ -8,7 +8,7 @@
 
 [Выкупаем товары](https://github.com/motiontopatience/China/wiki/Buyout)
 
-Оформляем доставку — soon
+[Доставка](https://github.com/motiontopatience/2chFaBuyoutGuide/wiki/Shipping)
 
 
 
